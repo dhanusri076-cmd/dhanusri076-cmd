@@ -1,16 +1,18 @@
-## Hi there 👋
+### Hi, I'm Dhanu Sri Kanugula 👋
 
-<!--
-**dhanusri076-cmd/dhanusri076-cmd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a **Cybersecurity Student** learning how to protect people from online scams, phishing attacks, and digital threats. I am currently looking for an entry-level **Cybersecurity Internship** where I can learn, contribute, and grow my hands-on skills.
 
-Here are some ideas to get you started:
+#### 🔍 What I'm Focusing On
+- **Scam & Phishing Analysis:** Studying real-world online scams, fake job offers, and social engineering red flags to help others stay safe.
+- **Security Fundamentals:** Learning how websites, networks, and online safety tools work.
+- **Student Projects:** Exploring web applications and safety-focused concepts (`Link_safety_checker`, `SafeHer`, `Flow-and-Focus`).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 📚 Currently Learning
+- Phishing & Fraud Detection
+- Basic Web & Network Security
+- Linux & Security Tools
+
+#### 📫 Connect With Me
+- **LinkedIn:** [://linkedin.com](https://www.://linkedin.com)
+- **Email:** dhanusri076@gmail.com
+
